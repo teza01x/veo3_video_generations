@@ -15,6 +15,6 @@ Generate stunning, realistic videos using **Google's Veo 3.1** model via the **G
 ## 🧩 Installation
 
 ```bash
-git clone https://github.com/yourname/veo-video-generator
-cd veo-video-generator
+git clone https://github.com/teza01x/veo3_video_generations
+cd veo3_video_generations
 npm install
